@@ -37,6 +37,10 @@ android {
             signingConfig = signingConfigs.getByName("debug")
         }
     }
+
+    dependencies {
+        implementation("com.google.android.material:material:1.13.0")
+    }
 }
 
 flutter {
